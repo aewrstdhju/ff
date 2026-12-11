@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "lit=false,tier=1": {
+      "model": "minecraft:block/campfire_off"
+    },
+    "lit=true,tier=1": {
+      "model": "minecraft:block/campfire"
+    },
+    "lit=false,tier=2": {
+      "model": "minecraft:block/campfire_off"
+    },
+    "lit=true,tier=2": {
+      "model": "minecraft:block/campfire"
+    },
+    "lit=false,tier=3": {
+      "model": "minecraft:block/campfire_off"
+    },
+    "lit=true,tier=3": {
+      "model": "minecraft:block/campfire"
+    },
+    "lit=false,tier=4": {
+      "model": "minecraft:block/campfire_off"
+    },
+    "lit=true,tier=4": {
+      "model": "minecraft:block/soul_campfire"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "SCS",
+    "LLL"
+  ],
+  "key": {
+    "S": "minecraft:stick",
+    "C": "minecraft:coal",
+    "L": "#minecraft:logs"
+  },
+  "result": {
+    "id": "lesforest:camp_heart",
+    "count": 1
+  }
+}

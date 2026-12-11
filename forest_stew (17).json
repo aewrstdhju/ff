@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MM",
+    "B "
+  ],
+  "key": {
+    "M": "minecraft:shelf_mushroom",
+    "B": "minecraft:bowl"
+  },
+  "result": {
+    "id": "lesforest:forest_stew",
+    "count": 1
+  }
+}

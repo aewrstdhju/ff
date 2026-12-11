@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "lesforest",
+  "version": "0.1.0",
+  "name": "Лес помнит",
+  "description": "Выживите в растущем лесу и победите Корневика.",
+  "icon": "assets/lesforest/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "ru.lesforest.LesForest"
+    ],
+    "client": [
+      "ru.lesforest.client.LesForestClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

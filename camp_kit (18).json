@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WWW",
+    "LSL",
+    "LLL"
+  ],
+  "key": {
+    "W": "#minecraft:wool",
+    "L": "minecraft:leather",
+    "S": "minecraft:string"
+  },
+  "result": {
+    "id": "lesforest:camp_kit",
+    "count": 1
+  }
+}
